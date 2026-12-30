@@ -22,7 +22,7 @@
 
 ---
 
-## 二、首批核心 Skill 索引
+## 二、核心 Skill 索引
 
 | Skill 目录 | 用途简介 | 来源 | 文档入口 |
 | :--- | :--- | :--- | :--- |
@@ -30,6 +30,7 @@
 | `project-goals/` | 成功衡量与子系统验收标准及优先级顺序 | Paperclip 公司技能库（Winter / 西西整理） | [SKILL.md](./project-goals/SKILL.md) / [README.md](./project-goals/README.md) |
 | `empirical-research/` | 新需求与新想法的实证研究判断原则、一手来源规范与停损线 | Paperclip 公司技能库（Winter / 西西整理） | [SKILL.md](./empirical-research/SKILL.md) / [README.md](./empirical-research/README.md) |
 | `google-video-pipeline/` | Google 会员额度池 AI 视频流水线判断、选档策略、五种搭法与 Paperclip 落地规范 | leaf_sanren 实测帖（Winter / 西西整理） | [SKILL.md](./google-video-pipeline/SKILL.md) / [README.md](./google-video-pipeline/README.md) |
+| `lure-pokedex-video-pipeline/` | 60 秒 16-bit 像素科普短视频（《路亚图鉴》系列）端到端配置驱动制作流水线与质检交付规范 | 实战沉淀（WIN-4 / WIN-24 / WIN-26，winterrich 整理） | [SKILL.md](./lure-pokedex-video-pipeline/SKILL.md) / [README.md](./lure-pokedex-video-pipeline/README.md) |
 
 ---
 
@@ -45,6 +46,9 @@ winter-useful-skill/
 │   ├── README.md
 │   └── SKILL.md
 ├── google-video-pipeline/
+│   ├── README.md
+│   └── SKILL.md
+├── lure-pokedex-video-pipeline/
 │   ├── README.md
 │   └── SKILL.md
 └── project-goals/
