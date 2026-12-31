@@ -1,0 +1,5 @@
+name: "ai_video_budget"
+title: "AI 视频四本账与镜头预算"
+description: "为 Tootyan 等 AI 视频出片做四本账分账、镜头预算和生成前报价，控制 Flow 点数、Colab 单元、API 赠金和助手额度消耗时使用。"
+category: "Work and knowledge"
+include_in_prompt: false

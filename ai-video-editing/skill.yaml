@@ -1,0 +1,5 @@
+name: "ai_video_editing"
+title: "AI 视频剪辑出口与拉片拆解"
+description: "AI 视频剪辑时选择代码成片、时间线排轨或可编辑草稿出口，并做拉片拆解、钩子 A/B 实验和口播精剪时使用，适用于 Tootyan 出片。"
+category: "Work and knowledge"
+include_in_prompt: false

@@ -1,0 +1,5 @@
+name: "colab_gpu_discipline"
+title: "Colab 云显卡使用纪律"
+description: "用 Google Colab 云显卡跑超分、渲染和开源视频模型时控制计算单元消耗，覆盖开机计费、关机报账、选卡和最小验证实验。"
+category: "Work and knowledge"
+include_in_prompt: false

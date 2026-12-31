@@ -1,0 +1,5 @@
+name: "agent_quota_discipline"
+title: "多 Agent 派活额度纪律"
+description: "通过 Paseo 给 Antigravity、WorkBuddy、Grokbot 等多 Agent 派活时控制额度，覆盖不定时唤醒、单点执行、WorkBuddy 替补和 worktree 隔离分支。"
+category: "Work and knowledge"
+include_in_prompt: false
